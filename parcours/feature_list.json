@@ -1,0 +1,208 @@
+{
+  "project": "parcours-ai-engineer",
+  "last_updated": "2026-12-05",
+  "rules": {
+    "single_active_feature": true,
+    "passing_requires_evidence": true,
+    "do_not_skip_verification": true
+  },
+  "status_legend": {
+    "not_started": "Le module n'est pas encore écrit.",
+    "in_progress": "Le module est écrit ; la preuve de William est attendue.",
+    "blocked": "Le module ne peut pas avancer tant qu'un blocage noté n'est pas levé.",
+    "passing": "Acquis : William a fourni la preuve et réussi la grille."
+  },
+  "field_legend": {
+    "priority": "Ordre dans le parcours (0 = premier). William peut le changer.",
+    "question": "Titre du module, sous forme de question. Vide tant que le module n'est pas écrit.",
+    "verification": "La preuve attendue, définie avant d'écrire la leçon.",
+    "evidence": "Seulement « preuve fournie le <date> ». Jamais de capture ni de sortie brute : le dépôt est public.",
+    "estimated_hours": "Durée estimée en heures, fixée à l'écriture du module.",
+    "completes_course": "Leçons ou projets du cours que le module cite et complète, sans les modifier."
+  },
+  "watch": [
+    {
+      "title": "Plusieurs agents ensemble",
+      "notes": "Déjà traité par les leçons 13 et 14 du cours ; une leçon 15 est proposée en amont. À suivre, pas à réécrire.",
+      "completes_course": [
+        "docs/fr/lectures/lecture-13-loop-engineering",
+        "docs/fr/lectures/lecture-14-graph-engineering"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "id": "m00",
+      "priority": 0,
+      "area": "parcours",
+      "title": "Entrée sans code",
+      "question": "Comment rendre un agent fiable sur mon propre dépôt quand je ne lis pas le code ?",
+      "user_visible_behavior": "Appliquer à un dépôt de William les trois idées des projets 1 à 3 du cours : avec et sans règles, dépôt lisible par l'agent, continuité entre sessions.",
+      "status": "not_started",
+      "lesson_dir": "docs/fr/parcours/module-00-entree-sans-code/",
+      "completes_course": [
+        "docs/fr/projects/project-01-baseline-vs-minimal-harness",
+        "docs/fr/projects/project-02-agent-readable-workspace",
+        "docs/fr/projects/project-03-multi-session-continuity",
+        "docs/fr/lectures/lecture-03-why-the-repository-must-become-the-system-of-record",
+        "docs/fr/lectures/lecture-05-why-long-running-tasks-lose-continuity"
+      ],
+      "verification": [],
+      "evidence": [],
+      "estimated_hours": null,
+      "notes": ""
+    },
+    {
+      "id": "m01",
+      "priority": 1,
+      "area": "parcours",
+      "title": "Sécurité des agents",
+      "question": "",
+      "user_visible_behavior": "Injection de prompt, permissions, secrets, extensions tierces.",
+      "status": "not_started",
+      "lesson_dir": "docs/fr/parcours/module-01-securite-agents/",
+      "completes_course": [
+        "docs/fr/lectures/lecture-07-why-agents-overreach-and-under-finish"
+      ],
+      "verification": [],
+      "evidence": [],
+      "estimated_hours": null,
+      "notes": ""
+    },
+    {
+      "id": "m02",
+      "priority": 2,
+      "area": "parcours",
+      "title": "Évaluations",
+      "question": "",
+      "user_visible_behavior": "Jeu de cas, correcteur automatique, suivi des régressions.",
+      "status": "not_started",
+      "lesson_dir": "docs/fr/parcours/module-02-evaluations/",
+      "completes_course": [
+        "docs/fr/lectures/lecture-09-why-agents-declare-victory-too-early",
+        "docs/fr/lectures/lecture-10-why-end-to-end-testing-changes-results"
+      ],
+      "verification": [],
+      "evidence": [],
+      "estimated_hours": null,
+      "notes": ""
+    },
+    {
+      "id": "m03",
+      "priority": 3,
+      "area": "parcours",
+      "title": "Outils et MCP",
+      "question": "",
+      "user_visible_behavior": "Concevoir un outil, brancher un serveur MCP.",
+      "status": "not_started",
+      "lesson_dir": "docs/fr/parcours/module-03-outils-mcp/",
+      "completes_course": [
+        "docs/fr/lectures/lecture-02-what-a-harness-actually-is"
+      ],
+      "verification": [],
+      "evidence": [],
+      "estimated_hours": null,
+      "notes": ""
+    },
+    {
+      "id": "m04",
+      "priority": 4,
+      "area": "parcours",
+      "title": "RAG",
+      "question": "",
+      "user_visible_behavior": "Faire répondre un modèle à partir des documents d'un client, avec ses sources.",
+      "status": "not_started",
+      "lesson_dir": "docs/fr/parcours/module-04-rag/",
+      "completes_course": [
+        "docs/fr/projects/project-05-grounded-qa-verification"
+      ],
+      "verification": [],
+      "evidence": [],
+      "estimated_hours": null,
+      "notes": ""
+    },
+    {
+      "id": "m05",
+      "priority": 5,
+      "area": "parcours",
+      "title": "Coût et choix du modèle",
+      "question": "",
+      "user_visible_behavior": "Budget de tokens, cache, arbitrage coût, latence, qualité.",
+      "status": "not_started",
+      "lesson_dir": "docs/fr/parcours/module-05-cout-choix-modele/",
+      "completes_course": [],
+      "verification": [],
+      "evidence": [],
+      "estimated_hours": null,
+      "notes": "Aucune leçon du cours ne traite ce sujet : module entièrement nouveau."
+    },
+    {
+      "id": "m06",
+      "priority": 6,
+      "area": "parcours",
+      "title": "Agents hors du code",
+      "question": "",
+      "user_visible_behavior": "Un flux métier de bout en bout, avec validation humaine.",
+      "status": "not_started",
+      "lesson_dir": "docs/fr/parcours/module-06-agents-hors-code/",
+      "completes_course": [
+        "docs/fr/lectures/lecture-13-loop-engineering"
+      ],
+      "verification": [],
+      "evidence": [],
+      "estimated_hours": null,
+      "notes": ""
+    },
+    {
+      "id": "m07",
+      "priority": 7,
+      "area": "parcours",
+      "title": "Mise en production",
+      "question": "",
+      "user_visible_behavior": "Serveur, journaux, alertes, retour en arrière.",
+      "status": "not_started",
+      "lesson_dir": "docs/fr/parcours/module-07-mise-en-production/",
+      "completes_course": [
+        "docs/fr/lectures/lecture-11-why-observability-belongs-inside-the-harness",
+        "docs/fr/projects/project-06-runtime-observability-and-debugging"
+      ],
+      "verification": [],
+      "evidence": [],
+      "estimated_hours": null,
+      "notes": ""
+    },
+    {
+      "id": "m08",
+      "priority": 8,
+      "area": "parcours",
+      "title": "Décisions d'architecture",
+      "question": "",
+      "user_visible_behavior": "Choisir entre flux simple, RAG et agent ; acheter ou construire ; écrire la décision et son compromis.",
+      "status": "not_started",
+      "lesson_dir": "docs/fr/parcours/module-08-decisions-architecture/",
+      "completes_course": [
+        "docs/fr/lectures/lecture-13-loop-engineering",
+        "docs/fr/lectures/lecture-14-graph-engineering"
+      ],
+      "verification": [],
+      "evidence": [],
+      "estimated_hours": null,
+      "notes": ""
+    },
+    {
+      "id": "m09",
+      "priority": 9,
+      "area": "parcours",
+      "title": "Étude de cas, offre et première mission",
+      "question": "",
+      "user_visible_behavior": "Un projet réel de William raconté pour un client.",
+      "status": "not_started",
+      "lesson_dir": "docs/fr/parcours/module-09-etude-de-cas-offre/",
+      "completes_course": [],
+      "verification": [],
+      "evidence": [],
+      "estimated_hours": null,
+      "notes": "Aucune leçon du cours ne traite ce sujet : module entièrement nouveau."
+    }
+  ]
+}
