@@ -22,3 +22,13 @@ Journal de session, d'après le modèle `docs/en/resources/templates/claude-prog
 - Preuve : sans objet (aucun module).
 - Risque ou question ouverte : la preuve attendue et la durée de chaque module restent à définir, module par module, avant l'écriture de sa leçon.
 - Étape suivante : fil « Fixer la cible » (ordre des modules, langue) et fil « Grille du marché ».
+
+### Session 002 — Grille du marché
+
+- Date : 2026-12-05
+- But : relever les compétences demandées par les offres à distance « AI engineer », « AI architect », « AI automation engineer » et les rattacher aux modules.
+- Fait : `parcours/grille-marche.md` (44 pages lues, 19 offres gardées, 12 échecs, 13 écartées ; grille compétences vers modules ; trois propositions). `feature_list.json` non modifié.
+- Contrôles lancés : `npm ci`, `npm run anchors:check`, `npm run docs:build` (résultats dans la demande de fusion).
+- Preuve : sans objet (aucun module).
+- Risque ou question ouverte : les sites d'offres sont bloqués pour les commandes du terminal ; seul l'outil de lecture web passe, parfois sur une copie de quelques jours. Python et TypeScript (13 et 10 offres sur 19) ne sont couverts par aucun module.
+- Étape suivante : William décide des trois propositions de `grille-marche.md`, une à la fois.
