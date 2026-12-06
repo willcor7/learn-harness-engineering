@@ -22,6 +22,7 @@ D'après le modèle `docs/en/resources/templates/session-handoff.md`.
 - Relecture faite et corrigée. Fusion de la demande dans `parcours` : décision de William.
 - Ensuite, aider William à faire le module. Aucun autre module ne s'écrit avant sa preuve.
 - Ce qui compte comme acquis : la preuve fournie par William et la grille réussie ; alors m00 passe à `passing` avec « preuve fournie le <date> ».
+- Grille du marché : `parcours/grille-marche.md`. Propositions restantes à décider par William : 1 (ajouter un module « relire le code qu'un agent écrit ») et 3 (élargir m01 à la conformité). La proposition 2 (remonter m06) est faite.
 - À ne pas changer : la branche `main`, et les leçons existantes du cours.
 
 ## Commandes

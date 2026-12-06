@@ -49,3 +49,13 @@ Journal de session, d'après le modèle `docs/en/resources/templates/claude-prog
 - Relecture par un second fil (une passe, 16 remarques dont 2 bloquantes) : les 16 sont corrigées, aucune écartée. Principales : la phrase « All CRITICAL… » n'est pas la dernière ligne de l'audit ; le contrôle critique « fichier de verrouillage des dépendances » n'était pas expliqué (un dépôt sans dépendances reste à 6 / 7, accepté par la grille) ; mots techniques non définis.
 - Risque ou question ouverte : le sélecteur de langue du site propose des pages `parcours` dans les autres langues, qui n'existent pas.
 - Étape suivante : relecture, puis William fait le module sur son dépôt et montre la preuve.
+
+### Session 004 — Grille du marché
+
+- Date : 2026-12-05
+- But : relever les compétences demandées par les offres à distance « AI engineer », « AI architect », « AI automation engineer » et les rattacher aux modules.
+- Fait : `parcours/grille-marche.md` (44 pages lues, 19 offres gardées, 12 échecs, 13 écartées ; grille compétences vers modules ; trois propositions). `feature_list.json` non modifié.
+- Contrôles lancés : `npm ci`, `npm run anchors:check`, `npm run docs:build` (résultats dans la demande de fusion).
+- Preuve : sans objet (aucun module).
+- Risque ou question ouverte : les sites d'offres sont bloqués pour les commandes du terminal ; seul l'outil de lecture web passe, parfois sur une copie de quelques jours. Python et TypeScript (13 et 10 offres sur 19) ne sont couverts par aucun module.
+- Étape suivante : la proposition 2 (remonter m06) est déjà appliquée par la session 002 ; William décide des propositions 1 et 3 de `grille-marche.md`, une à la fois, sans ouvrir de nouveau module avant la preuve du module 0.
