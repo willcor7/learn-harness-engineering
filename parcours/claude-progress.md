@@ -46,5 +46,6 @@ Journal de session, d'après le modèle `docs/en/resources/templates/claude-prog
 - Essayé sur un dépôt jetable (Linux) : `audit-harness.sh` avant (2 / 7 critiques) et après (7 / 7), `create-harness.mjs --agent-file CLAUDE.md`, les commandes `git` du projet. Non essayé : les sessions Claude Code elles-mêmes, macOS, WSL.
 - Constats sur les outils du cours : l'audit cherche des mots anglais (un `CLAUDE.md` en français échoue au contrôle « what is this system? » sans un titre `Overview`) ; `create-harness.mjs` écrit `progress.md` alors que l'audit cherche `PROGRESS.md` (sans effet sur macOS, échec sous Linux). Les deux sont expliqués dans les exercices 1 et 3.
 - Contrôles lancés : `npm ci`, `npm run anchors:check`, `npm run docs:build` (résultats dans la demande de fusion).
-- Risque ou question ouverte : relecture du module par un second fil à faire ; le sélecteur de langue du site propose des pages `parcours` dans les autres langues, qui n'existent pas.
+- Relecture par un second fil (une passe, 16 remarques dont 2 bloquantes) : les 16 sont corrigées, aucune écartée. Principales : la phrase « All CRITICAL… » n'est pas la dernière ligne de l'audit ; le contrôle critique « fichier de verrouillage des dépendances » n'était pas expliqué (un dépôt sans dépendances reste à 6 / 7, accepté par la grille) ; mots techniques non définis.
+- Risque ou question ouverte : le sélecteur de langue du site propose des pages `parcours` dans les autres langues, qui n'existent pas.
 - Étape suivante : relecture, puis William fait le module sur son dépôt et montre la preuve.

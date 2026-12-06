@@ -16,11 +16,10 @@ D'après le modèle `docs/en/resources/templates/session-handoff.md`.
 
 - Les sessions Claude Code du projet, macOS et WSL n'ont pas pu être essayés : seul William peut le faire.
 - Le sélecteur de langue du site pointe vers des pages `parcours` qui n'existent qu'en français.
-- Relecture du module 0 par un second fil : à faire.
 
 ## Prochaine étape
 
-- Relecture du module 0 par un second fil, sans le raisonnement de l'auteur ; corriger ou écarter chaque remarque avec sa raison.
+- Relecture faite et corrigée. Fusion de la demande dans `parcours` : décision de William.
 - Ensuite, aider William à faire le module. Aucun autre module ne s'écrit avant sa preuve.
 - Ce qui compte comme acquis : la preuve fournie par William et la grille réussie ; alors m00 passe à `passing` avec « preuve fournie le <date> ».
 - À ne pas changer : la branche `main`, et les leçons existantes du cours.

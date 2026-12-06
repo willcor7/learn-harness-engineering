@@ -14,13 +14,15 @@ Il se passe alors trois choses que vous connaissez sans doute :
 
 Vous ne lisez pas le code, donc vous ne pouvez pas tout relire derrière lui. La réponse de ce module : **ce n'est pas à vous de tout contrôler, c'est au dépôt de porter les règles, l'état et la vérification**. Vous, vous contrôlez que ces trois choses existent et qu'elles servent.
 
-## Six mots, définis une fois
+## Huit mots, définis une fois
 
 - **Agent** : un modèle d'IA qui ne se contente pas de répondre, mais agit : il lit des fichiers, lance des commandes, modifie le projet. Ici, Claude Code.
 - **Session** : une conversation avec l'agent, du premier message jusqu'à la fermeture ou à la commande `/clear`. Chaque session commence avec une mémoire vide.
 - **Contexte** : tout ce que l'agent a sous les yeux pendant une session : vos messages, les fichiers lus, les résultats des commandes. Ce qui n'est pas dans le contexte n'existe pas pour lui.
 - **Harnais** (*harness* en anglais) : l'ensemble des fichiers et des commandes qui encadrent l'agent dans un dépôt : ses consignes, l'état du travail, la façon de vérifier. Le cours entier porte sur ce mot ([Leçon 02](../../lectures/lecture-02-what-a-harness-actually-is/index.md)).
 - **Terminal** : la fenêtre où l'on tape des commandes (sur Mac : application « Terminal »). Une **commande** est une ligne qu'on y tape puis qu'on valide avec Entrée.
+- **Racine** du dépôt : son dossier principal, celui qui contient tous les autres.
+- **Commit** : un enregistrement daté de l'état du dépôt, avec un message. « Faire un commit », c'est enregistrer ; on peut toujours revenir à un commit précédent.
 - **`CLAUDE.md`** : un fichier texte à la racine du dépôt. Claude Code le lit automatiquement au début de chaque session. C'est la porte d'entrée du harnais.
 
 ## Idée 1. Les règles changent le résultat, et cela se mesure
@@ -52,7 +54,7 @@ Un dépôt « lisible par l'agent » répond tout seul à quatre questions, dans
 |---|---|
 | Qu'est-ce que ce projet, et quelles sont les règles ? | `CLAUDE.md` |
 | Comment vérifier que tout marche ? | `init.sh`, un petit programme qui installe et lance les vérifications en une seule commande |
-| Qu'est-ce qui est fait, en cours, à faire ? | `feature_list.json`, la liste des fonctionnalités et de leur état |
+| Qu'est-ce qui est fait, en cours, à faire ? | `feature_list.json`, la liste des fonctionnalités et de leur état, au format JSON (un format de texte structuré que les programmes lisent facilement) |
 | Où en était-on à la dernière session ? | `PROGRESS.md` et `session-handoff.md` |
 
 Deux limites, tirées de la documentation de Claude Code (source 1) :
@@ -79,14 +81,22 @@ Un piège : Claude Code a aussi une **mémoire automatique**, des notes qu'il pr
 
 Le cours fournit deux outils, que vous lancerez dans le projet :
 
-- **`tools/audit-harness.sh`** lit votre dépôt et coche une liste de 70 contrôles environ. Sept sont marqués `CRITICAL` (indispensables), les autres `RECOMMENDED` (bonnes pratiques). Il ne modifie rien.
+- **`tools/audit-harness.sh`** lit votre dépôt et coche une liste d'environ 70 contrôles (le total varie selon les fichiers présents). Il ne modifie rien. Sept contrôles sont marqués `CRITICAL` (indispensables), les autres `RECOMMENDED` (bonnes pratiques). Les sept indispensables, en clair :
+  1. un fichier de consignes `CLAUDE.md` (ou `AGENTS.md`) existe à la racine ;
+  2. ses dix premières lignes disent ce qu'est le projet ;
+  3. il donne la commande de vérification ;
+  4. la même commande est documentée comme commande de vérification (second contrôle, presque identique au précédent) ;
+  5. un **fichier de verrouillage des dépendances** existe : la liste exacte des briques extérieures dont le projet a besoin, avec leurs versions (`package-lock.json`, `requirements.txt`, `go.sum`…), pour que l'installation donne le même résultat partout ;
+  6. un fichier `PROGRESS.md` existe à la racine ;
+  7. ce fichier a un bloc « Current State » (état actuel).
 - **`skills/harness-creator`** est une *skill*, c'est-à-dire un dossier de consignes et de petits programmes que Claude Code peut utiliser quand la tâche s'y prête (source 3). Son programme `create-harness.mjs` crée les fichiers de base du harnais. Il ne remplace jamais un fichier existant, sauf si on le lui demande avec l'option `--force`.
 
-Trois limites à connaître avant de lire leurs résultats :
+Quatre limites à connaître avant de lire leurs résultats :
 
 1. **L'audit vérifie la présence, pas l'efficacité.** Un `CLAUDE.md` peut cocher toutes les cases et donner des règles inutiles. C'est pourquoi la preuve contient aussi la même tâche faite deux fois et une reprise réelle.
-2. **L'audit lit l'anglais.** Pour savoir si `CLAUDE.md` dit ce qu'est le projet, il cherche des mots comme *project*, *system*, *app* ou *overview*. Une phrase en français (« Ce projet est… ») ne suffit pas : ajoutez un titre `## Overview (vue d'ensemble)`. Constaté en essayant l'outil le 2026-12-06.
-3. **Ne visez pas 70 sur 70.** Le module 0 vise les 7 contrôles `CRITICAL`. Les autres correspondent aux leçons 7 à 12 du cours et viendront plus tard, s'ils servent.
+2. **L'audit lit l'anglais.** Pour savoir si `CLAUDE.md` dit ce qu'est le projet, il cherche des morceaux de mots comme *project*, *system*, *app* ou *overview*. Une phrase en français peut ne pas suffire : « Cette application… » passe (elle contient *app*), « Ce projet est… » échoue. Le plus simple : ajoutez un titre `## Overview (vue d'ensemble)`. Constaté en essayant l'outil le 2026-12-06.
+3. **Un dépôt sans dépendances reste à 6 sur 7.** Un site en HTML simple, ou un petit outil sans briques extérieures, n'a pas de fichier de verrouillage. Créer un fichier vide pour faire passer l'audit ne prouverait rien : le projet explique quoi faire (étape 2.4).
+4. **Ne visez pas 70 sur 70.** Le module 0 vise les 7 contrôles `CRITICAL`. Les autres correspondent aux leçons 7 à 12 du cours et viendront plus tard, s'ils servent.
 
 ## Sources
 
