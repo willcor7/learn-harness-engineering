@@ -1,6 +1,6 @@
 {
   "project": "parcours-ai-engineer",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "rules": {
     "single_active_feature": true,
     "passing_requires_evidence": true,
@@ -70,8 +70,25 @@
       "notes": ""
     },
     {
-      "id": "m02",
+      "id": "m06",
       "priority": 2,
+      "area": "parcours",
+      "title": "Agents hors du code",
+      "question": "",
+      "user_visible_behavior": "Un flux métier de bout en bout, avec validation humaine.",
+      "status": "not_started",
+      "lesson_dir": "docs/fr/parcours/module-06-agents-hors-code/",
+      "completes_course": [
+        "docs/fr/lectures/lecture-13-loop-engineering"
+      ],
+      "verification": [],
+      "evidence": [],
+      "estimated_hours": null,
+      "notes": "Remonté de la 7e à la 3e place le 2026-12-06 par décision de William (grille du marché : compétence la plus demandée)."
+    },
+    {
+      "id": "m02",
+      "priority": 3,
       "area": "parcours",
       "title": "Évaluations",
       "question": "",
@@ -89,7 +106,7 @@
     },
     {
       "id": "m03",
-      "priority": 3,
+      "priority": 4,
       "area": "parcours",
       "title": "Outils et MCP",
       "question": "",
@@ -106,7 +123,7 @@
     },
     {
       "id": "m04",
-      "priority": 4,
+      "priority": 5,
       "area": "parcours",
       "title": "RAG",
       "question": "",
@@ -123,7 +140,7 @@
     },
     {
       "id": "m05",
-      "priority": 5,
+      "priority": 6,
       "area": "parcours",
       "title": "Coût et choix du modèle",
       "question": "",
@@ -135,23 +152,6 @@
       "evidence": [],
       "estimated_hours": null,
       "notes": "Aucune leçon du cours ne traite ce sujet : module entièrement nouveau."
-    },
-    {
-      "id": "m06",
-      "priority": 6,
-      "area": "parcours",
-      "title": "Agents hors du code",
-      "question": "",
-      "user_visible_behavior": "Un flux métier de bout en bout, avec validation humaine.",
-      "status": "not_started",
-      "lesson_dir": "docs/fr/parcours/module-06-agents-hors-code/",
-      "completes_course": [
-        "docs/fr/lectures/lecture-13-loop-engineering"
-      ],
-      "verification": [],
-      "evidence": [],
-      "estimated_hours": null,
-      "notes": ""
     },
     {
       "id": "m07",
