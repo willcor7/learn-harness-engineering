@@ -4,26 +4,27 @@ D'après le modèle `docs/en/resources/templates/session-handoff.md`.
 
 ## Vérifié maintenant
 
-- Le registre du parcours existe : `parcours/feature_list.json` (dix modules, tous `not_started`), `claude-progress.md`, ce fichier, `README.md`.
-- Contrôles passés le 2026-12-05 : `npm ci`, `npm run anchors:check`, `npm run docs:build`.
+- Le registre du parcours existe : `parcours/feature_list.json`, `claude-progress.md`, ce fichier, `README.md`.
+- Module 0 écrit dans `docs/fr/parcours/module-00-entree-sans-code/` et listé dans le menu français ; m00 est `in_progress`.
+- Contrôles passés le 2026-12-06 : `npm ci`, `npm run anchors:check`, `npm run docs:build`.
 
 ## Changé à la dernière session
 
-- `feature_list.json` : ordre des modules (champ `priority`) ; m06 passe 3e. Journal : langue et ordre notés. Aucun fichier du cours modifié.
+- Ajout de `docs/fr/parcours/` (page d'accueil du parcours et module 0), entrée « Parcours » dans le menu français de `docs/.vitepress/config.mts`, m00 à `in_progress` avec sa preuve et sa durée (8 h).
 
 ## Cassé ou non vérifié
 
-- Aucun module n'a encore de preuve attendue ni de durée.
-- Ordre fixé par William le 2026-12-06 : m00, m01, m06, puis m02 à m05, m07 à m09. Il peut encore le changer.
+- Les sessions Claude Code du projet, macOS et WSL n'ont pas pu être essayés : seul William peut le faire.
+- Le sélecteur de langue du site pointe vers des pages `parcours` qui n'existent qu'en français.
 
 ## Prochaine étape
 
-- Cible fixée (langue : français d'abord ; ordre ci-dessus). Propositions restantes de la grille du marché : à décider par William.
-- Ensuite : écrire le module 0, « Comment rendre un agent fiable sur mon propre dépôt quand je ne lis pas le code ? », en définissant sa preuve avant la leçon.
-- Ce qui compte comme acquis : la preuve fournie par William et la grille réussie.
+- Relecture faite et corrigée. Fusion de la demande dans `parcours` : décision de William.
+- Ensuite, aider William à faire le module. Aucun autre module ne s'écrit avant sa preuve.
+- Ce qui compte comme acquis : la preuve fournie par William et la grille réussie ; alors m00 passe à `passing` avec « preuve fournie le <date> ».
 - À ne pas changer : la branche `main`, et les leçons existantes du cours.
 
 ## Commandes
 
 - Démarrage : lire les trois fichiers de `parcours/`.
-- Vérification : `npm ci && npm run anchors:check && npm run docs:build`.
+- Vérification : `npm ci --replace-registry-host=always --registry=https://registry.npmjs.org/ && npm run anchors:check && npm run docs:build`.
