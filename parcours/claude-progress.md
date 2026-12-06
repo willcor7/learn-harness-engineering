@@ -10,6 +10,8 @@ Journal de session, d'après le modèle `docs/en/resources/templates/claude-prog
 - Modules acquis : 0 sur 10.
 - Module en cours : aucun.
 - Blocage : aucun.
+- Langue du parcours : français d'abord. La version anglaise d'un module s'écrit seulement si William décide de le proposer à walkinglabs.
+- Ordre des trois premiers modules : m00 Entrée sans code, m01 Sécurité des agents, m06 Agents hors du code.
 
 ## Sessions
 
@@ -22,3 +24,15 @@ Journal de session, d'après le modèle `docs/en/resources/templates/claude-prog
 - Preuve : sans objet (aucun module).
 - Risque ou question ouverte : la preuve attendue et la durée de chaque module restent à définir, module par module, avant l'écriture de sa leçon.
 - Étape suivante : fil « Fixer la cible » (ordre des modules, langue) et fil « Grille du marché ».
+
+### Session 002 — Fixer la cible
+
+- Date : 2026-12-06
+- But : recueillir les décisions de William sur la cible du parcours.
+- Fait : cinq décisions prises dans la conversation du projet. Seules la langue et l'ordre entrent dans le dépôt ; les trois autres réponses sont personnelles et restent dans le projet.
+- Langue : français d'abord, anglais seulement pour proposer un module à walkinglabs.
+- Ordre : m00 Entrée sans code, m01 Sécurité des agents, m06 Agents hors du code (remonté de la 7e à la 3e place), puis m02, m03, m04, m05, m07, m08, m09. Les identifiants des modules ne changent pas ; seul le champ `priority` change.
+- Contrôles lancés : `npm ci`, `npm run anchors:check`, `npm run docs:build` (résultats dans la demande de fusion).
+- Preuve : sans objet (aucun module).
+- Risque ou question ouverte : les autres propositions de la grille du marché (module « relire le code », sécurité élargie à la conformité) restent à décider par William.
+- Étape suivante : écrire le module 0, en définissant sa preuve avant la leçon.
