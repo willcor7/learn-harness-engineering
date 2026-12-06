@@ -19,6 +19,7 @@ D'après le modèle `docs/en/resources/templates/session-handoff.md`.
 ## Prochaine étape
 
 - Cible fixée (langue : français d'abord ; ordre ci-dessus). Propositions restantes de la grille du marché : à décider par William.
+- Grille du marché : `parcours/grille-marche.md`. Propositions restantes : 1 (ajouter un module « relire le code qu'un agent écrit ») et 3 (élargir m01 à la conformité). La proposition 2 (remonter m06) est faite.
 - Ensuite : écrire le module 0, « Comment rendre un agent fiable sur mon propre dépôt quand je ne lis pas le code ? », en définissant sa preuve avant la leçon.
 - Ce qui compte comme acquis : la preuve fournie par William et la grille réussie.
 - À ne pas changer : la branche `main`, et les leçons existantes du cours.
