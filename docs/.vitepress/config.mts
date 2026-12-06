@@ -920,6 +920,22 @@ const createLocaleTheme = (
   };
 };
 
+// Parcours AI engineer : modules en français seulement (pas de version dans les autres langues).
+const frParcoursItems = [
+  { text: "Le parcours", link: "/fr/parcours/" },
+  { text: "Module 0 · Rendre un agent fiable sans lire le code", link: "/fr/parcours/module-00-entree-sans-code/" },
+  { text: "Module 0 · Leçon", link: "/fr/parcours/module-00-entree-sans-code/lecon" },
+  { text: "Module 0 · Projet", link: "/fr/parcours/module-00-entree-sans-code/projet" },
+  { text: "Module 0 · Exercices", link: "/fr/parcours/module-00-entree-sans-code/exercices" },
+  { text: "Module 0 · Grille", link: "/fr/parcours/module-00-entree-sans-code/grille" }
+];
+
+const withFrParcours = (theme: ReturnType<typeof createLocaleTheme>) => ({
+  ...theme,
+  nav: [...theme.nav.slice(0, 2), { text: "Parcours", link: "/fr/parcours/", activeMatch: "^/fr/parcours/" }, ...theme.nav.slice(2)],
+  sidebar: { "/fr/parcours/": [{ text: "Parcours AI engineer", items: frParcoursItems }], ...theme.sidebar }
+});
+
 const enSourceItems = {
   lectures: enLectureItems,
   projects: enProjectItems,
@@ -1160,7 +1176,7 @@ export default withMermaid(
         label: "Français",
         lang: "fr-FR",
         link: "/fr/",
-        themeConfig: createLocaleTheme("fr", frSourceItems, {
+        themeConfig: withFrParcours(createLocaleTheme("fr", frSourceItems, {
           lectures: "Cours",
           projects: "Projets",
           resources: "Bibliothèque",
@@ -1177,7 +1193,7 @@ export default withMermaid(
           darkModeSwitch: "Thème",
           lightModeSwitchTitle: "Passer au thème clair",
           darkModeSwitchTitle: "Passer au thème sombre",
-        }),
+        })),
       },
       de: {
         label: "Deutsch",

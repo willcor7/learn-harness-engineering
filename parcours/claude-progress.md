@@ -8,7 +8,7 @@ Journal de session, d'après le modèle `docs/en/resources/templates/claude-prog
 - Démarrage : lire `feature_list.json`, ce journal et `session-handoff.md`.
 - Contrôles avant fusion (ceux de la CI) : `npm ci`, `npm run anchors:check`, `npm run docs:build`.
 - Modules acquis : 0 sur 10.
-- Module en cours : aucun.
+- Module en cours : m00 Entrée sans code, écrit le 2026-12-06 (`in_progress`) ; la preuve de William est attendue.
 - Blocage : aucun.
 - Langue du parcours : français d'abord. La version anglaise d'un module s'écrit seulement si William décide de le proposer à walkinglabs.
 - Ordre des trois premiers modules : m00 Entrée sans code, m01 Sécurité des agents, m06 Agents hors du code.
@@ -36,3 +36,15 @@ Journal de session, d'après le modèle `docs/en/resources/templates/claude-prog
 - Preuve : sans objet (aucun module).
 - Risque ou question ouverte : les autres propositions de la grille du marché (module « relire le code », sécurité élargie à la conformité) restent à décider par William.
 - Étape suivante : écrire le module 0, en définissant sa preuve avant la leçon.
+
+### Session 003 — Écrire le module 0
+
+- Date : 2026-12-06
+- But : écrire le module 0, « Comment rendre un agent fiable sur mon propre dépôt quand je ne lis pas le code ? ».
+- Preuve définie avant la leçon : audit avant et après (7 / 7 critiques), même tâche faite deux fois avec un tableau d'observation, reprise dans une session neuve qui cite le fichier de reprise. Montrée dans la conversation du projet, jamais dans le dépôt.
+- Fait : `docs/fr/parcours/index.md` et `docs/fr/parcours/module-00-entree-sans-code/` (présentation, leçon, projet, cinq exercices avec corrigé, grille ; durée estimée 8 h). Entrée « Parcours » dans le menu français de `docs/.vitepress/config.mts`. m00 passe à `in_progress` dans `feature_list.json`.
+- Essayé sur un dépôt jetable (Linux) : `audit-harness.sh` avant (2 / 7 critiques) et après (7 / 7), `create-harness.mjs --agent-file CLAUDE.md`, les commandes `git` du projet. Non essayé : les sessions Claude Code elles-mêmes, macOS, WSL.
+- Constats sur les outils du cours : l'audit cherche des mots anglais (un `CLAUDE.md` en français échoue au contrôle « what is this system? » sans un titre `Overview`) ; `create-harness.mjs` écrit `progress.md` alors que l'audit cherche `PROGRESS.md` (sans effet sur macOS, échec sous Linux). Les deux sont expliqués dans les exercices 1 et 3.
+- Contrôles lancés : `npm ci`, `npm run anchors:check`, `npm run docs:build` (résultats dans la demande de fusion).
+- Risque ou question ouverte : relecture du module par un second fil à faire ; le sélecteur de langue du site propose des pages `parcours` dans les autres langues, qui n'existent pas.
+- Étape suivante : relecture, puis William fait le module sur son dépôt et montre la preuve.

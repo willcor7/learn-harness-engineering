@@ -38,7 +38,7 @@
       "title": "Entrée sans code",
       "question": "Comment rendre un agent fiable sur mon propre dépôt quand je ne lis pas le code ?",
       "user_visible_behavior": "Appliquer à un dépôt de William les trois idées des projets 1 à 3 du cours : avec et sans règles, dépôt lisible par l'agent, continuité entre sessions.",
-      "status": "not_started",
+      "status": "in_progress",
       "lesson_dir": "docs/fr/parcours/module-00-entree-sans-code/",
       "completes_course": [
         "docs/fr/projects/project-01-baseline-vs-minimal-harness",
@@ -47,10 +47,15 @@
         "docs/fr/lectures/lecture-03-why-the-repository-must-become-the-system-of-record",
         "docs/fr/lectures/lecture-05-why-long-running-tasks-lose-continuity"
       ],
-      "verification": [],
+      "verification": [
+        "Résumé de tools/audit-harness.sh sur le dépôt de William, avant et après : après, « Critical: 7 / 7 » et « All CRITICAL harness components are present. »",
+        "La même tâche faite deux fois (avant et après le harnais), avec le tableau d'observation rempli pour les deux essais.",
+        "Une session neuve où « Reprends le travail. » donne la bonne prochaine étape, et où l'agent cite PROGRESS.md ou session-handoff.md comme source.",
+        "Grille du module réussie (six critères obligatoires à oui)."
+      ],
       "evidence": [],
-      "estimated_hours": null,
-      "notes": ""
+      "estimated_hours": 8,
+      "notes": "Écrit le 2026-12-06 (leçon, projet, cinq exercices, grille). Preuve montrée dans la conversation du projet, jamais dans le dépôt."
     },
     {
       "id": "m01",
